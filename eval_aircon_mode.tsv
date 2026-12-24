@@ -1,0 +1,30 @@
+# text	control	payload        (held-out: A/C on vs auto vs off. Never in the training data, see gen_train_data.py)
+# on = turn the A/C on as it was; auto = auto mode.
+เปิดแอร์ให้หน่อยนะ	climate/mode	on
+อยากให้เปิดแอร์	climate/mode	on
+แอร์เปิดได้เลย	climate/mode	on
+เครื่องปรับอากาศ เปิดให้หน่อย	climate/mode	on
+เปิดแอร์ในรถให้หน่อย	climate/mode	on
+Turn the air conditioner on	climate/mode	on
+Switch the AC on please	climate/mode	on
+Start the AC	climate/mode	on
+Get the air con going	climate/mode	on
+Can you put the air conditioning on	climate/mode	on
+ขอแอร์แบบออโต้	climate/mode	auto
+เปิดแอร์โหมดออโต้	climate/mode	auto
+ปรับแอร์เป็นอัตโนมัติ	climate/mode	auto
+ตั้งแอร์ออโต้ให้หน่อย	climate/mode	auto
+แอร์อัตโนมัติ	climate/mode	auto
+ใช้โหมดแอร์อัตโนมัติ	climate/mode	auto
+เปลี่ยนแอร์เป็นโหมดออโต้	climate/mode	auto
+Set the air conditioning to automatic	climate/mode	auto
+AC auto mode	climate/mode	auto
+Switch the climate to auto	climate/mode	auto
+Turn on auto AC	climate/mode	auto
+Put the air con in automatic mode	climate/mode	auto
+ไม่ต้องเปิดแอร์แล้ว	climate/mode	off
+แอร์ปิดเลย	climate/mode	off
+ปิดแอร์ให้ที	climate/mode	off
+Turn the AC off now	climate/mode	off
+Air conditioning off please	climate/mode	off
+No more AC	climate/mode	off

@@ -3,7 +3,9 @@
 eval_laya.py  --  run Laya on labeled car commands, original vs pruned checkpoint
 
 Each command in the eval sets (eval_commands.tsv = tuning set, eval_heldout.tsv = paraphrases
-never used to tune questions) gets every question in the question file in one forward pass.
+never used to tune questions, and the phrase-family test sets eval_updown / eval_aircon_mode /
+eval_seat_vent / eval_media.tsv, kept out of training) gets every question in the question file in
+one forward pass.
 Laya scores each question as its own sequence, so this gives the same answers as asking them
 one at a time. Two question layouts are supported:
 
@@ -40,8 +42,8 @@ from collections import Counter, defaultdict
 
 os.environ.setdefault("USE_TF", "0")  # laya README: TF's runtime can deadlock model construction
 
-from common import (ASK_AGAIN_MARGIN, CACHE_DIR, CAR_QUESTIONS, EVAL_COMMANDS, EVAL_HELDOUT, FINETUNED_DIR,  # noqa: E402
-                    PRUNED_DIR, is_cjk,
+from common import (ASK_AGAIN_MARGIN, CACHE_DIR, CAR_QUESTIONS, EVAL_COMMANDS, EVAL_FAMILIES, EVAL_HELDOUT,  # noqa: E402
+                    FINETUNED_DIR, PRUNED_DIR, is_cjk,
                     is_thai, load_manifest)
 
 NUMERIC = {"climate/temperature": (17, 33), "climate/fan_mode": (0, 7)}
@@ -274,7 +276,7 @@ def compare(rows, a, b, tol, same_tokens):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--questions", default=CAR_QUESTIONS)
-    ap.add_argument("--evals", nargs="*", default=[EVAL_COMMANDS, EVAL_HELDOUT])
+    ap.add_argument("--evals", nargs="*", default=[EVAL_COMMANDS, EVAL_HELDOUT, *EVAL_FAMILIES])
     ap.add_argument("--models", nargs="*", default=["original", "pruned"],
                     help="original | pruned | finetuned | onnx | NAME=PATH, PATH a checkpoint dir or an .onnx file "
                          "(default: original pruned)")

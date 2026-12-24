@@ -1,0 +1,19 @@
+# text	control	payload        (steps of the temperature: dev set, used while writing onepass.py)
+เพิ่มอุณหภูมิ 2 องศา	climate/temperature	warmer
+เพิ่มอุณหภูมิอีก 1 องศา	climate/temperature	warmer
+เพิ่มแอร์ 3 องศา	climate/temperature	warmer
+ขออุ่นขึ้น 2 องศา	climate/temperature	warmer
+ปรับอุณหภูมิขึ้น 2 องศา	climate/temperature	warmer
+หนาว เพิ่มสัก 2 องศา	climate/temperature	warmer
+Raise the temperature by 2 degrees	climate/temperature	warmer
+2 degrees warmer	climate/temperature	warmer
+Turn it up 3 degrees	climate/temperature	warmer
+ลดอุณหภูมิ 2 องศา	climate/temperature	cooler
+ลดแอร์ 2 องศา	climate/temperature	cooler
+ลดลงอีก 1 องศา	climate/temperature	cooler
+ขอเย็นลง 3 องศา	climate/temperature	cooler
+ปรับอุณหภูมิลง 2 องศา	climate/temperature	cooler
+ร้อน ลดสัก 2 องศา	climate/temperature	cooler
+Lower the temperature by 2 degrees	climate/temperature	cooler
+2 degrees cooler	climate/temperature	cooler
+Bring it down 3 degrees	climate/temperature	cooler

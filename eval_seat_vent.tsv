@@ -1,0 +1,19 @@
+# text	control	payload        (held-out: seat ventilation off / low / high. Never in the training data, see gen_train_data.py)
+# The car has two levels, so "medium" / "กลาง" means low.
+เบาะคนขับเปิดลมเย็นแบบกลางๆ	seat_vent_driver	low
+ตั้งพัดลมเบาะผู้โดยสารเป็นปานกลาง	seat_vent_passenger	low
+ขอระบายอากาศเบาะคนขับระดับกลางหน่อย	seat_vent_driver	low
+Driver seat ventilation to medium please	seat_vent_driver	low
+Set the passenger seat fan to medium	seat_vent_passenger	low
+Medium cooling on the driver's seat	seat_vent_driver	low
+เปิดเบาะเย็นคนขับเบาๆ	seat_vent_driver	low
+Low ventilation for the driver seat	seat_vent_driver	low
+Passenger seat cooling, the lowest setting	seat_vent_passenger	low
+ระบายอากาศเบาะคนขับแรงสุดเลย	seat_vent_driver	high
+เปิดลมเบาะผู้โดยสารแรงๆ	seat_vent_passenger	high
+Max ventilation on the passenger seat	seat_vent_passenger	high
+Driver seat cooling on full	seat_vent_driver	high
+ปิดพัดลมเบาะคนขับ	seat_vent_driver	off
+ไม่ต้องเป่าลมเบาะผู้โดยสารแล้ว	seat_vent_passenger	off
+Turn the passenger seat ventilation off	seat_vent_passenger	off
+Driver seat fan off	seat_vent_driver	off

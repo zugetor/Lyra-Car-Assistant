@@ -1,0 +1,39 @@
+# text	control	payload        (hand-written, a temperature or a fan level said in few words; written before the casual number sentences in train_offtopic.py, never trained on, not for tuning)
+ขอเย็นที่ 23	climate/temperature	23
+22 พอแล้วแอร์	climate/temperature	22
+เอาแค่ 26 นะแอร์	climate/temperature	26
+ขยับไป 24 หน่อย	climate/temperature	24
+ไว้ที่ 25 ละกัน	climate/temperature	25
+แอร์ขอสัก 21	climate/temperature	21
+ลงมาที่ 20	climate/temperature	20
+ขึ้นไปที่ 27	climate/temperature	27
+แอร์รถเอา 23 องศา	climate/temperature	23
+สัก 24 องศาน่าจะดี	climate/temperature	24
+ร้อนจัง ขอ 19 องศา	climate/temperature	19
+หนาวแล้ว ขยับเป็น 28	climate/temperature	28
+ช่วยตั้ง 25 องศาที	climate/temperature	25
+ลมสัก 3 พอ	climate/fan_mode	3
+พัดลมขอเบอร์ 6	climate/fan_mode	6
+ลมแอร์เอาเบอร์ 2	climate/fan_mode	2
+แรงลมสักเบอร์ 4	climate/fan_mode	4
+พัดลมไว้ที่ 1 ก็พอ	climate/fan_mode	1
+ปรับแรงลมไปที่ 5	climate/fan_mode	5
+ลมแอร์ขึ้นเป็น 7	climate/fan_mode	7
+พัดลมแอร์ลงมาเหลือ 2	climate/fan_mode	2
+เอาพัดลมเบอร์ 3 ละกัน	climate/fan_mode	3
+Let's go with 23	climate/temperature	23
+22 would be nice	climate/temperature	22
+Can we have it at 25	climate/temperature	25
+Take it down to 20	climate/temperature	20
+Up to 27 please	climate/temperature	27
+Keep it at 24	climate/temperature	24
+I want 21 degrees in here	climate/temperature	21
+Cool the car to 19	climate/temperature	19
+Try 26 on the AC	climate/temperature	26
+Fan speed down to 2	climate/fan_mode	2
+Turn the blower to 6	climate/fan_mode	6
+I want the fan on 4	climate/fan_mode	4
+Level 3 for the fan	climate/fan_mode	3
+Get the fan up to 7	climate/fan_mode	7
+Fan at one, I mean 1	climate/fan_mode	1
+Keep the fan at 5	climate/fan_mode	5

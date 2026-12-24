@@ -1,10 +1,10 @@
 # text	control	payload        (labeled set for eval_laya.py; tab-separated; '-' = no payload)
-# payload: OPEN/CLOSE/STOP, auto/off, off/low/medium/high, on/off (= 1/0), a number, warmer/cooler, up/down,
+# payload: OPEN/CLOSE/STOP, on/auto/off, off/low/high (medium = low), on/off (= 1/0), a number, warmer/cooler, up/down,
 #          play/pause/next/previous/volume_up/volume_down/mute, carplay/android_auto
-เปิดแอร์	climate/mode	auto
+เปิดแอร์	climate/mode	on
 ตั้งแอร์เป็นออโต้	climate/mode	auto
 ปิดแอร์	climate/mode	off
-Turn on the climate	climate/mode	auto
+Turn on the climate	climate/mode	on
 Set the climate to auto	climate/mode	auto
 Turn off the AC	climate/mode	off
 เปิดแอร์ 23 องศา	climate/temperature	23
@@ -40,10 +40,10 @@ Stop the sunroof	sunroof	STOP
 ปิดม่านหลังคา	sunshade	CLOSE
 Open the sunshade	sunshade	OPEN
 Close the sun shade	sunshade	CLOSE
-เปิดเบาะระบายอากาศคนขับระดับกลาง	seat_vent_driver	medium
+เปิดเบาะระบายอากาศคนขับระดับกลาง	seat_vent_driver	low
 เปิดพัดลมเบาะผู้โดยสารระดับสูง	seat_vent_passenger	high
 ปิดเบาะระบายอากาศผู้โดยสาร	seat_vent_passenger	off
-Turn on driver seat ventilation medium	seat_vent_driver	medium
+Turn on driver seat ventilation medium	seat_vent_driver	low
 Passenger seat cooling high	seat_vent_passenger	high
 Turn off the passenger seat ventilation	seat_vent_passenger	off
 เปิดไฟเดย์ไลท์	drl	on

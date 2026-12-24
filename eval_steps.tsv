@@ -1,0 +1,25 @@
+# text	control	payload        (steps of the temperature, written 2026-12-22 before training on them; never trained on; scored for several versions since)
+แอร์หนาวไป ขึ้นให้ 2 องศา	climate/temperature	warmer
+ช่วยเพิ่มแอร์สัก 2 องศานะ	climate/temperature	warmer
+เอาขึ้นอีก 3 องศา	climate/temperature	warmer
+อุ่นกว่านี้ 2 องศา	climate/temperature	warmer
+ขยับอุณหภูมิขึ้น 1 องศา	climate/temperature	warmer
+บวกเพิ่ม 2 องศา	climate/temperature	warmer
+Nudge the temperature up 2 degrees	climate/temperature	warmer
+I'd like it 3 degrees warmer	climate/temperature	warmer
+Up by 2 degrees	climate/temperature	warmer
+Add 2 degrees to the AC	climate/temperature	warmer
+It's cold, go up 1 degree	climate/temperature	warmer
+Warm it by 4 degrees	climate/temperature	warmer
+แอร์ไม่เย็นเลย ลงอีก 2 องศา	climate/temperature	cooler
+ช่วยลดแอร์สัก 3 องศานะ	climate/temperature	cooler
+เอาลงอีก 2 องศา	climate/temperature	cooler
+เย็นกว่านี้ 2 องศา	climate/temperature	cooler
+ขยับอุณหภูมิลง 1 องศา	climate/temperature	cooler
+ลดไปอีก 4 องศาเลย	climate/temperature	cooler
+Nudge the temperature down 2 degrees	climate/temperature	cooler
+I'd like it 3 degrees cooler	climate/temperature	cooler
+Down by 2 degrees	climate/temperature	cooler
+Take 2 degrees off the AC	climate/temperature	cooler
+It's hot, go down 1 degree	climate/temperature	cooler
+Cool it by 4 degrees	climate/temperature	cooler

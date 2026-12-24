@@ -1,5 +1,5 @@
 {
-  "_comment": "v2: v1 + media (play/pause/next/previous/volume/mute), open_app (CarPlay, Android Auto), and warmer/cooler + fan up/down when the command has no number. 13 controls + none.",
+  "_comment": "v3: v2 with one open/close question per moving part (ขึ้น/up opens the tailgate but closes a window), the A/C split into on / auto / off, and seat ventilation off / low / high (the car has two levels, medium is low). 13 controls + none.",
   "label_to_key": {
     "aircon": "climate/mode",
     "aircon_temp": "climate/temperature",
@@ -26,20 +26,59 @@
     }
   },
   "payloads": {
-    "motion": {
+    "windows": {
       "controls": [
-        "windows_all",
-        "tailgate",
-        "sunroof",
+        "windows_all"
+      ],
+      "question": {
+        "type": "choice",
+        "instructions": "What should the windows do?",
+        "criteria": {
+          "OPEN": "open, roll down, lower ลง",
+          "CLOSE": "close, roll up, raise ขึ้น",
+          "STOP": "stop moving หยุด"
+        }
+      }
+    },
+    "tailgate": {
+      "controls": [
+        "tailgate"
+      ],
+      "question": {
+        "type": "choice",
+        "instructions": "What should the tailgate do?",
+        "criteria": {
+          "OPEN": "open, lift up, raise ขึ้น",
+          "CLOSE": "close, put down, lower ลง",
+          "STOP": "stop moving หยุด"
+        }
+      }
+    },
+    "sunroof": {
+      "controls": [
+        "sunroof"
+      ],
+      "question": {
+        "type": "choice",
+        "instructions": "What should the sunroof do?",
+        "criteria": {
+          "OPEN": "open, slide or tilt open",
+          "CLOSE": "close it",
+          "STOP": "stop moving หยุด"
+        }
+      }
+    },
+    "sunshade": {
+      "controls": [
         "sunshade"
       ],
       "question": {
         "type": "choice",
-        "instructions": "What should the part do?",
+        "instructions": "What should the sunshade do?",
         "criteria": {
-          "OPEN": "open it",
-          "CLOSE": "close it",
-          "STOP": "stop moving"
+          "OPEN": "open, pull back",
+          "CLOSE": "close, draw it over",
+          "STOP": "stop moving หยุด"
         }
       }
     },
@@ -51,7 +90,8 @@
         "type": "choice",
         "instructions": "What should the air conditioner do?",
         "criteria": {
-          "auto": "turn on or auto เปิด ออโต้",
+          "on": "turn on เปิด",
+          "auto": "auto mode ออโต้ อัตโนมัติ",
           "off": "turn off ปิด"
         }
       }
@@ -94,8 +134,7 @@
         "instructions": "Which level does the command ask for?",
         "criteria": {
           "off": "turn it off ปิด",
-          "low": "low level ระดับต่ำ เบา",
-          "medium": "medium level ระดับกลาง",
+          "low": "low or medium level ต่ำ เบา กลาง",
           "high": "high level ระดับสูง แรง"
         }
       }

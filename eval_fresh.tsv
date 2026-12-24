@@ -1,0 +1,185 @@
+# text	control	payload        (fresh test set, written 2026-12-22 before the one-pass models were trained; never trained on, not for tuning; scored for several versions since)
+เปิดแอร์ทีครับ รถตากแดดมา	climate/mode	on
+ขอแอร์ด่วนเลยค่ะ	climate/mode	on
+Can we have the AC on	climate/mode	on
+Get the air con going please	climate/mode	on
+เปลี่ยนแอร์เป็นออโต้ที	climate/mode	auto
+ให้แอร์ทำงานแบบอัตโนมัติไปเลย	climate/mode	auto
+Switch the climate control to automatic	climate/mode	auto
+Let's go with auto AC	climate/mode	auto
+แอร์ปิดไปเลยดีกว่า	climate/mode	off
+เลิกเปิดแอร์ได้แล้ว	climate/mode	off
+I don't need the AC anymore	climate/mode	off
+AC off for now	climate/mode	off
+เอาสัก 23 องศา	climate/temperature	23
+แอร์ 26 กำลังดี	climate/temperature	26
+Make it 21 degrees	climate/temperature	21
+Could you put the temperature at 25	climate/temperature	25
+เย็นจนปวดหัวแล้ว เพิ่มองศาให้ที	climate/temperature	warmer
+หนาวไปหน่อยนะ	climate/temperature	warmer
+My fingers are frozen, warm it up	climate/temperature	warmer
+Not so cold, turn the heat up a touch	climate/temperature	warmer
+เหงื่อออกเต็มเลย ขอเย็นกว่านี้	climate/temperature	cooler
+ลดองศาลงอีกนิดนึง	climate/temperature	cooler
+I'm sweating buckets, cool it down	climate/temperature	cooler
+Make it a little colder	climate/temperature	cooler
+ขอลมเบอร์ 4	climate/fan_mode	4
+พัดลมแอร์เอาแค่ 1 พอ	climate/fan_mode	1
+Put the fan at 3	climate/fan_mode	3
+Fan speed 7 please	climate/fan_mode	7
+เร่งลมแอร์ขึ้นอีก	climate/fan_mode	up
+ลมแอร์ออกน้อยจัง เพิ่มหน่อย	climate/fan_mode	up
+Make the fan stronger	climate/fan_mode	up
+Raise the fan speed	climate/fan_mode	up
+เบาพัดลมแอร์ลงนิดนึง	climate/fan_mode	down
+ลมแอร์เป่าแรงไป เบาหน่อย	climate/fan_mode	down
+Lower the fan speed a little	climate/fan_mode	down
+The fan is blowing too hard	climate/fan_mode	down
+ลดกระจกลงทุกบานเลยนะ	windows_all	OPEN
+อยากรับลมข้างนอก เปิดหน้าต่างให้หน่อย	windows_all	OPEN
+Let some fresh air in, open the windows	windows_all	OPEN
+Drop every window for me	windows_all	OPEN
+กระจกขึ้นให้หมดเลย	windows_all	CLOSE
+ช่วยเอาหน้าต่างขึ้นทั้งคัน	windows_all	CLOSE
+Roll the windows up, it's raining	windows_all	CLOSE
+I want the windows closed	windows_all	CLOSE
+กระจกพอแค่นั้น	windows_all	STOP
+หยุดหน้าต่างไว้ตรงนั้นแหละ	windows_all	STOP
+Leave the windows where they are now	windows_all	STOP
+Stop the windows right now	windows_all	STOP
+ช่วยเปิดฝาท้ายที ถือของอยู่	tailgate	OPEN
+ท้ายรถเปิดให้หน่อยสิ	tailgate	OPEN
+My hands are full, get the trunk open	tailgate	OPEN
+I need the tailgate open	tailgate	OPEN
+ใส่ของเสร็จแล้ว ปิดท้ายเลย	tailgate	CLOSE
+เอาฝากระโปรงท้ายลงได้แล้ว	tailgate	CLOSE
+Everything's loaded, bring the trunk down	tailgate	CLOSE
+Tailgate can close now	tailgate	CLOSE
+ฝาท้ายหยุดก่อน ติดเพดาน	tailgate	STOP
+หยุดประตูท้ายเดี๋ยวนี้	tailgate	STOP
+Stop the trunk, it'll hit the ceiling	tailgate	STOP
+Hold the tailgate right there	tailgate	STOP
+เปิดซันรูฟดูดาวหน่อย	sunroof	OPEN
+อยากเปิดซันรูฟรับลม	sunroof	OPEN
+Let's open the sunroof for some air	sunroof	OPEN
+I'd love the sunroof open tonight	sunroof	OPEN
+ฝนเริ่มลงแล้ว ปิดซันรูฟที	sunroof	CLOSE
+ซันรูฟปิดให้สนิทเลย	sunroof	CLOSE
+Close up the sunroof, it's starting to rain	sunroof	CLOSE
+Get the sunroof shut	sunroof	CLOSE
+ซันรูฟหยุดตรงนี้พอ	sunroof	STOP
+พอแล้ว ไม่ต้องเลื่อนซันรูฟต่อ	sunroof	STOP
+Sunroof, don't go any further	sunroof	STOP
+That's enough, hold the sunroof	sunroof	STOP
+เก็บม่านบังแดดให้ที อยากเห็นฟ้า	sunshade	OPEN
+เลื่อนม่านเปิดออกหน่อย	sunshade	OPEN
+Get the shade out of the way, I want to see the sky	sunshade	OPEN
+Open up the shade above us	sunshade	OPEN
+แดดส่องหัว ปิดม่านหลังคาที	sunshade	CLOSE
+ดึงม่านบังแดดมาปิดให้หน่อย	sunshade	CLOSE
+Too much sun, close the shade	sunshade	CLOSE
+Draw the sunshade please	sunshade	CLOSE
+ม่านหยุดก่อนนะ	sunshade	STOP
+หยุดม่านบังแดดไว้แค่นี้	sunshade	STOP
+Stop the shade there	sunshade	STOP
+The shade is fine right there, stop it	sunshade	STOP
+ปิดพัดลมเบาะคนขับเถอะ	seat_vent_driver	off
+เบาะคนขับไม่ต้องเป่าแล้ว	seat_vent_driver	off
+Turn my driver's seat cooling off	seat_vent_driver	off
+No more ventilation on the driver seat	seat_vent_driver	off
+เบาะคนขับเป่าเบาๆ พอ	seat_vent_driver	low
+ลมเบาะฝั่งคนขับเอาเบาที่สุด	seat_vent_driver	low
+Driver seat ventilation on the low setting	seat_vent_driver	low
+Just a gentle breeze on the driver seat	seat_vent_driver	low
+เบาะคนขับเป่าแรงสุดเลย	seat_vent_driver	high
+หลังเปียกแล้ว เปิดลมเบาะคนขับแรงๆ	seat_vent_driver	high
+Driver's seat fan at full power	seat_vent_driver	high
+Cool the driver seat as much as you can	seat_vent_driver	high
+เบาะผู้โดยสารปิดลมได้แล้ว	seat_vent_passenger	off
+เลิกเป่าเบาะข้างคนขับที	seat_vent_passenger	off
+Switch off the passenger seat fan	seat_vent_passenger	off
+The passenger doesn't want seat cooling anymore	seat_vent_passenger	off
+เบาะคนนั่งข้างเปิดลมเบาๆ	seat_vent_passenger	low
+ขอลมเบาะผู้โดยสารเบอร์ต่ำสุด	seat_vent_passenger	low
+Put my passenger's seat cooling on the lowest level	seat_vent_passenger	low
+A little air on the passenger seat	seat_vent_passenger	low
+แฟนร้อน เปิดเบาะเย็นฝั่งผู้โดยสารแรงสุด	seat_vent_passenger	high
+เร่งพัดลมเบาะผู้โดยสารให้สุด	seat_vent_passenger	high
+Passenger seat ventilation all the way up	seat_vent_passenger	high
+Blast the passenger seat cooling	seat_vent_passenger	high
+เปิดไฟเดย์ไลท์ทีนะ จะออกรถแล้ว	drl	on
+ขอไฟ DRL ติดด้วย	drl	on
+I'd like the daytime lights on	drl	on
+I want the DRL on	drl	on
+ดับไฟเดย์ไลท์หน่อย	drl	off
+ไฟวิ่งกลางวันไม่ต้องเปิดแล้ว	drl	off
+Kill the daytime running lights	drl	off
+DRL can go off now	drl	off
+มือถือแบตจะหมด เปิดแท่นชาร์จที	wireless_charging	on
+เปิดชาร์จไร้สายไว้เลย	wireless_charging	on
+Get the charging pad going	wireless_charging	on
+Start charging my phone on the pad	wireless_charging	on
+แท่นชาร์จมือถือปิดก่อน เครื่องร้อน	wireless_charging	off
+ไม่ชาร์จไร้สายแล้ว	wireless_charging	off
+Stop wireless charging, my phone is hot	wireless_charging	off
+Charging pad can go off	wireless_charging	off
+เปิดเพลงฟังกันหน่อย	media	play
+เล่นเพลงต่อจากเมื่อกี้เลย	media	play
+Put on some music	media	play
+Resume the song	media	play
+หยุดเพลงแป๊บ รับสายก่อน	media	pause
+เพลงหยุดไว้แป๊บนึง ขอคุยก่อน	media	pause
+Pause that song for a second	media	pause
+Hold the music for a moment	media	pause
+ไม่เอาเพลงนี้ ขอเพลงใหม่	media	next
+ไปแทร็กถัดไปเลย	media	next
+Skip this one	media	next
+Play the next track please	media	next
+ย้อนกลับไปเพลงก่อนหน้านี้ที	media	previous
+อยากฟังเพลงเมื่อกี้อีกรอบ	media	previous
+Go back one song	media	previous
+Play that last song again	media	previous
+เร่งเสียงเพลงขึ้นหน่อย	media	volume_up
+เพลงเบาไป ไม่ได้ยินเลย	media	volume_up
+I can barely hear the music	media	volume_up
+Volume up a bit	media	volume_up
+เพลงดังไปนะ ลดหน่อย	media	volume_down
+เบาเสียงลงนิดนึง ลูกหลับ	media	volume_down
+The music is way too loud	media	volume_down
+Bring the volume down	media	volume_down
+ปิดเสียงไปเลยก่อน	media	mute
+เงียบเสียงให้หมดที	media	mute
+Not a single sound please, mute it	media	mute
+Cut the sound completely	media	mute
+เปิดหน้าคาร์เพลย์ให้ที	open_app	carplay
+ต่อ CarPlay หน่อย	open_app	carplay
+Show me CarPlay	open_app	carplay
+Switch over to CarPlay	open_app	carplay
+สลับไปหน้าแอนดรอยด์ออโต้ให้หน่อย	open_app	android_auto
+เปิด Android Auto ขึ้นจอที	open_app	android_auto
+Bring up Android Auto	open_app	android_auto
+I'd rather use Android Auto	open_app	android_auto
+โทรหาแม่ให้หน่อย	none	-
+พรุ่งนี้ฝนจะตกไหม	none	-
+นำทางไปเซ็นทรัลลาดพร้าว	none	-
+แบตรถจะพอถึงบ้านไหมเนี่ย	none	-
+เปิดไฟหน้าให้ที	none	-
+ล็อกรถให้ด้วย	none	-
+กระจกหน้ามัว ปัดน้ำฝนให้ที	none	-
+ตอนนี้กี่โมงแล้ว	none	-
+จอดตรงนี้ได้ไหม	none	-
+เมื่อกี้พูดว่าอะไรนะ	none	-
+หิวข้าวจังเลย	none	-
+แวะปั๊มข้างหน้าด้วยนะ	none	-
+What's the weather like in Chiang Mai	none	-
+Call the office	none	-
+The windscreen is wet, wipers please	none	-
+How much battery is left	none	-
+Fold the mirrors	none	-
+Make sure every door is locked	none	-
+Take me to the airport	none	-
+Am I going to be late	none	-
+Do you know any good jokes	none	-
+Did anyone text me today	none	-
+Where's the nearest charger	none	-
+Move my seat back a little	none	-

@@ -12,11 +12,17 @@ five inputs laya's ONNXAgent feeds:
   qtype          int64 [rows]           0 choice, 1 score, 2 noul
   -> logits [rows, options], act_logits [rows, 2]
 
-Then 8-bit quantization without calibration data. Two kinds (--quant):
+Then quantization without calibration data. Three kinds (--quant):
 
   weight8 (default)  weights stored as int8 (MatMulNBits, 8 bits, blocks of 128; embedding table
-                     int8 per row), math done in float. Logits stay within ~0.5 of FP32 and come out
-                     the same on native ONNX Runtime and ONNX Runtime Web.
+                     int8 per row). With --accuracy-level 4 (default) ONNX Runtime also does the
+                     matrix math in int8, so the cost follows the number of tokens. With float math
+                     (--accuracy-level 0, the export before) every call first turns the weights back
+                     into float32, which costs about the same however short the input is. On the eval
+                     sets both give the same decisions except commands the model is torn on.
+                     ONNX Runtime Web ignores the setting and does float math.
+  weight4            the same with 4-bit weights (blocks of 128, symmetric): ~154 MB instead of ~212 MB
+                     and faster again, but a few eval commands flip (see README).
   dynamic            onnxruntime's quantize_dynamic: activations are quantized to int8 at run time
                      too. Smaller kernels, but the results depend on the runtime: low-ranked logits
                      moved by up to ~9 between ORT optimization levels, and the browser build flipped
@@ -44,6 +50,8 @@ Usage:
   python step3_export_onnx.py
   python step3_export_onnx.py --src laya_pruned_enth --keep-fp32
   python step3_export_onnx.py --quant dynamic         # the older activation-quantized INT8
+  python step3_export_onnx.py --accuracy-level 0      # 8-bit weights with float math (the export before)
+  python step3_export_onnx.py --quant weight4 --out export_q4
   python step3_export_onnx.py --single-file           # weights inside laya.onnx (more RAM at load)
 """
 import argparse
@@ -119,7 +127,7 @@ def compare(name, sess, model, batches):
     return worst, flips
 
 
-def write_bundle_files(src, out):
+def write_bundle_files(src, out, questions):
     """Everything next to the graph that ONNXAgent and the runtimes read. export/ is what gets uploaded to
     Hugging Face, so absolute paths into this checkout become relative."""
     for name in ("rl_agent_config.json", "config.json", "finetune_summary.json"):
@@ -136,7 +144,7 @@ def write_bundle_files(src, out):
         tokenizer = json.load(f)
     with open(tj, "w", encoding="utf-8") as f:
         json.dump(tokenizer, f, ensure_ascii=False, separators=(",", ":"))
-    shutil.copy(CAR_QUESTIONS, out)
+    shutil.copy(questions, os.path.join(out, "car_questions.json"))
 
 
 def main():
@@ -147,8 +155,11 @@ def main():
     ap.add_argument("--keep-fp32", action="store_true", help="keep export/laya_fp32.onnx (~800 MB)")
     ap.add_argument("--single-file", action="store_true",
                     help="keep the weights inside laya.onnx instead of laya.onnx.data (uses ~2x the RAM at load)")
-    ap.add_argument("--quant", default="weight8", choices=["weight8", "dynamic"],
-                    help="weight8: int8 weights, float math (default); dynamic: int8 activations too")
+    ap.add_argument("--quant", default="weight8", choices=["weight8", "weight4", "dynamic"],
+                    help="weight8: 8-bit weights (default); weight4: 4-bit weights; dynamic: int8 activations too")
+    ap.add_argument("--accuracy-level", type=int, default=4, choices=[0, 1, 2, 3, 4],
+                    help="MatMulNBits math for weight8/weight4: 4 = int8 (default), 0 = unset (float)")
+    ap.add_argument("--questions", default=CAR_QUESTIONS, help="question file the bundle ships with")
     args = ap.parse_args()
 
     import onnx
@@ -172,7 +183,7 @@ def main():
     # aten::_transformer_encoder_layer_fwd, which has no ONNX export
     torch.backends.mha.set_fastpath_enabled(False)
 
-    with open(CAR_QUESTIONS, encoding="utf-8") as f:
+    with open(args.questions, encoding="utf-8") as f:
         qcfg = json.load(f)
     questions = {"control": qcfg["control"], **{f"p_{g}": s["question"] for g, s in qcfg["payloads"].items()}}
     texts = [l.split("\t")[0] for l in open(EVAL_HELDOUT, encoding="utf-8") if "\t" in l and not l.startswith("#")]
@@ -205,8 +216,12 @@ def main():
         import logging
         from onnxruntime.quantization.matmul_nbits_quantizer import MatMulNBitsQuantizer
         logging.getLogger("onnxruntime.quantization.matmul_nbits_quantizer").setLevel(logging.WARNING)
-        print("[*] Quantizing weights to 8 bits (MatMulNBits, block 128; embedding int8 per row) ...")
-        q = MatMulNBitsQuantizer(fp32_path, bits=8, block_size=128, is_symmetric=True, accuracy_level=None,
+        bits = 4 if args.quant == "weight4" else 8
+        level = args.accuracy_level or None
+        print(f"[*] Quantizing weights to {bits} bits (MatMulNBits, block 128, "
+              f"{'int8' if level == 4 else 'float' if level is None else f'level {level}'} math; "
+              "embedding int8 per row) ...")
+        q = MatMulNBitsQuantizer(fp32_path, bits=bits, block_size=128, is_symmetric=True, accuracy_level=level,
                                  op_types_to_quantize=("MatMul",))
         q.process()
         tmp = int8_path + ".matmul.onnx"
@@ -235,12 +250,14 @@ def main():
     print(f"   {args.quant}: max logit change between ORT optimization levels {drift:.4f}"
           + ("  (runtime-dependent: browser / device may answer differently)" if drift > 0.05 else ""))
 
-    write_bundle_files(args.src, args.out)
+    write_bundle_files(args.src, args.out, args.questions)
     if not args.keep_fp32:
         os.remove(fp32_path)
 
     files = [p for p in (int8_path, data_path) if os.path.exists(p)]
     report = {"src": os.path.relpath(args.src), "opset": args.opset, "quant": args.quant,
+              "accuracy_level": args.accuracy_level if args.quant != "dynamic" else None,
+              "questions": os.path.relpath(args.questions),
               "files": [os.path.basename(p) for p in files],
               "onnx_mb": round(sum(os.path.getsize(p) for p in files) / MB, 1),
               "fp32_vs_torch_max_logit_diff": w32, "quant_vs_torch_max_logit_diff": w8, "quant_flips": f8,

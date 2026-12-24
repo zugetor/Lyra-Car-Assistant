@@ -1,0 +1,15 @@
+# text	control	payload        (seat ventilation without a level, for choosing the seed; never in the training data)
+ขอลมเย็นๆ ที่เบาะคนขับ	seat_vent_driver	low
+เบาะคนขับ เปิดเป่าลมที	seat_vent_driver	low
+เปิดตัวเป่าเบาะคนขับ	seat_vent_driver	low
+Get the driver seat fan running	seat_vent_driver	low
+Ventilate the driver seat	seat_vent_driver	low
+Driver seat cooling please, my back is warm	seat_vent_driver	low
+เบาะผู้โดยสาร เปิดเป่าลมที	seat_vent_passenger	low
+ขอลมเย็นๆ ที่เบาะผู้โดยสาร	seat_vent_passenger	low
+เปิดตัวเป่าเบาะข้างคนขับ	seat_vent_passenger	low
+Get the passenger seat fan running	seat_vent_passenger	low
+Ventilate the passenger seat	seat_vent_passenger	low
+Passenger seat cooling please, she's warm	seat_vent_passenger	low
+เบาพัดลมเบาะคนขับลงนิดนึง	seat_vent_driver	low
+Ease off the passenger seat fan	seat_vent_passenger	low

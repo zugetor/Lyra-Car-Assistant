@@ -1,0 +1,26 @@
+# text	control	payload        (held-out: seat ventilation switched on, or turned down, without naming a level. That means low.
+# Written before the training sentences; never in the training data, see seat_commands in onepass.py)
+ช่วยเป่าลมเบาะคนขับที	seat_vent_driver	low
+อยากได้ลมที่เบาะคนขับ	seat_vent_driver	low
+เบาะคนขับร้อน เปิดพัดลมเบาะหน่อย	seat_vent_driver	low
+เปิดระบบเบาะเย็นให้คนขับ	seat_vent_driver	low
+เปิดเบาะระบายอากาศคนขับ	seat_vent_driver	low
+เบาะฝั่งคนขับขอลมหน่อย	seat_vent_driver	low
+ที่นั่งคนขับเปิดพัดลมด้วย	seat_vent_driver	low
+หลังร้อนจัง เป่าเบาะคนขับให้ที	seat_vent_driver	low
+Can you get my seat fan going, driver side	seat_vent_driver	low
+I want the driver seat ventilated	seat_vent_driver	low
+Start cooling the driver seat	seat_vent_driver	low
+Driver's seat, fan on please	seat_vent_driver	low
+เปิดลมให้เบาะข้างคนขับหน่อย	seat_vent_passenger	low
+แฟนอยากได้พัดลมเบาะ เปิดฝั่งผู้โดยสารที	seat_vent_passenger	low
+เปิดเบาะเย็นให้ผู้โดยสาร	seat_vent_passenger	low
+เบาะคนข้างๆ เปิดพัดลมที	seat_vent_passenger	low
+ช่วยเป่าลมเบาะผู้โดยสาร	seat_vent_passenger	low
+ผู้โดยสารขอพัดลมเบาะ	seat_vent_passenger	low
+Passenger seat, fan on please	seat_vent_passenger	low
+Start cooling the passenger seat	seat_vent_passenger	low
+Could you ventilate the passenger's seat	seat_vent_passenger	low
+Give the passenger seat some air	seat_vent_passenger	low
+ลดพัดลมเบาะคนขับลงหน่อย	seat_vent_driver	low
+พัดลมเบาะผู้โดยสารแรงไป เบาลงที	seat_vent_passenger	low

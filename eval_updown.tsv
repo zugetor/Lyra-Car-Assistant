@@ -1,0 +1,62 @@
+# text	control	payload        (held-out: up/down for the moving parts. Never in the training data, see gen_train_data.py)
+# Tailgate: up = OPEN, down = CLOSE. Windows: up = CLOSE, down = OPEN. One window on its own is windows_all for now.
+# The first lines of each block are phrases the v2 model got wrong; the rest are new phrasings.
+เอาฝาท้ายลง	tailgate	CLOSE
+ปรับท้ายลง	tailgate	CLOSE
+เอาฝาท้ายขึ้น	tailgate	OPEN
+ปรับท้ายขึ้น	tailgate	OPEN
+ดันฝาท้ายลงให้หน่อย	tailgate	CLOSE
+เลื่อนฝาหลังลง	tailgate	CLOSE
+ฝาท้ายขึ้น	tailgate	OPEN
+ท้ายรถลงได้เลย	tailgate	CLOSE
+ขอฝาท้ายขึ้นหน่อย	tailgate	OPEN
+เอาประตูหลังลงที	tailgate	CLOSE
+ปรับฝากระโปรงท้ายขึ้น	tailgate	OPEN
+ยกท้ายขึ้นให้หน่อยครับ	tailgate	OPEN
+tailgate up	tailgate	OPEN
+put the tailgate up	tailgate	OPEN
+raise the tailgate	tailgate	OPEN
+trunk up	tailgate	OPEN
+tailgate down	tailgate	CLOSE
+put the tailgate down	tailgate	CLOSE
+lower the tailgate	tailgate	CLOSE
+bring the tailgate down	tailgate	CLOSE
+put the trunk down	tailgate	CLOSE
+Lift the trunk up	tailgate	OPEN
+Bring the boot down please	tailgate	CLOSE
+Lower the trunk lid	tailgate	CLOSE
+Raise the hatch for me	tailgate	OPEN
+เอากระจกลง	windows_all	OPEN
+ปรับกระจกขึ้น	windows_all	CLOSE
+เอากระจกขึ้น	windows_all	CLOSE
+ลดกระจกฝั่งคนขับลงหน่อย	windows_all	OPEN
+เอากระจกผู้โดยสารลง	windows_all	OPEN
+ปรับกระจกหลังลง	windows_all	OPEN
+ขึ้นกระจกฝั่งซ้ายให้หน่อย	windows_all	CLOSE
+กระจกลงหน่อย	windows_all	OPEN
+กระจกขึ้นให้หมด	windows_all	CLOSE
+ดันกระจกขึ้น	windows_all	CLOSE
+เลื่อนหน้าต่างขึ้นที	windows_all	CLOSE
+เอาหน้าต่างทุกบานลงเลย	windows_all	OPEN
+windows down	windows_all	OPEN
+window down	windows_all	OPEN
+roll the windows down	windows_all	OPEN
+windows up	windows_all	CLOSE
+window up	windows_all	CLOSE
+roll the windows up	windows_all	CLOSE
+Put the driver window down	windows_all	OPEN
+Roll my window up	windows_all	CLOSE
+Lower the passenger window	windows_all	OPEN
+Raise the rear windows	windows_all	CLOSE
+Bring all the windows up	windows_all	CLOSE
+Drop the windows	windows_all	OPEN
+แง้มหลังคาขึ้นหน่อย	sunroof	OPEN
+ยกซันรูฟขึ้น	sunroof	OPEN
+เอาซันรูฟลง	sunroof	CLOSE
+Tilt the sunroof up	sunroof	OPEN
+Put the sunroof down	sunroof	CLOSE
+Slide the roof back	sunroof	OPEN
+ดึงม่านหลังคากลับ	sunshade	OPEN
+ม่านบังแดดเก็บให้หน่อย	sunshade	OPEN
+Roll the sunshade back	sunshade	OPEN
+Pull the shade across	sunshade	CLOSE

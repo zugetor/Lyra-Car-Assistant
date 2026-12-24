@@ -44,6 +44,9 @@ def main():
     ap.add_argument("--micro-batch", type=int, default=8)
     ap.add_argument("--grad-accum", type=int, default=8, help="effective batch = micro-batch x grad-accum")
     ap.add_argument("--loss", default="rlcd", choices=["rlcd", "soft-ce"])
+    ap.add_argument("--label-smoothing", type=float, default=0.0,
+                    help="spread this much of each target over all options (0 = one-hot, as before)")
+    ap.add_argument("--seed", type=int, default=0, help="training seed (the calibration split keeps its own seed)")
     ap.add_argument("--device", default="auto")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
@@ -51,7 +54,8 @@ def main():
     from laya.train import TrainConfig, dry_run, finetune
 
     cfg = TrainConfig(epochs=args.epochs, micro_batch=args.micro_batch, grad_accum=args.grad_accum,
-                      loss=args.loss, shuffle_options=("choice",), eval_data=args.eval)
+                      loss=args.loss, label_smoothing=args.label_smoothing, seed=args.seed,
+                      shuffle_options=("choice",), eval_data=args.eval)
     if args.dry_run:
         print(json.dumps(dry_run(args.data, args.base, cfg), indent=2, default=str))
         return 0

@@ -1,0 +1,149 @@
+# text	control	payload        (dev set: hand-written, not from the generator, not in any eval set; for picking a run and the ask-again threshold)
+ช่วยเปิดเครื่องปรับอากาศที	climate/mode	on
+แอร์ยังไม่เปิดเลย เปิดให้หน่อย	climate/mode	on
+ขึ้นรถมาอบมาก แอร์ขอเลย	climate/mode	on
+เปิดแอร์เลยครับ	climate/mode	on
+AC on please	climate/mode	on
+Could you get the air conditioning running	climate/mode	on
+Fire up the AC	climate/mode	on
+It's stuffy in here, turn the air on	climate/mode	on
+ให้แอร์ปรับเองอัตโนมัติ	climate/mode	auto
+แอร์โหมด auto	climate/mode	auto
+อยากได้แอร์โหมดอัตโนมัติ	climate/mode	auto
+Climate on auto please	climate/mode	auto
+Let the AC run itself in auto	climate/mode	auto
+พอแล้ว ปิดแอร์เถอะ	climate/mode	off
+แอร์ไม่ต้องแล้วนะ ปิดไป	climate/mode	off
+ดับแอร์ให้หน่อย	climate/mode	off
+Can you kill the air con for me	climate/mode	off
+Shut off the air conditioning	climate/mode	off
+ขอ 22 องศา	climate/temperature	22
+ปรับแอร์ไปที่ 27	climate/temperature	27
+อุณหภูมิ 20 องศาพอ	climate/temperature	20
+ตั้งไว้ 18 องศาเลย	climate/temperature	18
+Set it to 22 degrees	climate/temperature	22
+I want 28 degrees in here	climate/temperature	28
+Temperature 19 please	climate/temperature	19
+มือเย็นเฉียบเลย ขออุ่นขึ้นหน่อย	climate/temperature	warmer
+แอร์เย็นเกินไปแล้ว	climate/temperature	warmer
+Bump the temperature up	climate/temperature	warmer
+It's chilly in here	climate/temperature	warmer
+Can you heat it up a little	climate/temperature	warmer
+อากาศในรถร้อนไป ลดลงอีกนิด	climate/temperature	cooler
+ขอเย็นลงอีกหน่อย	climate/temperature	cooler
+Drop the temperature a bit	climate/temperature	cooler
+Feels like an oven in this car	climate/temperature	cooler
+พัดลมแอร์ระดับ 5	climate/fan_mode	5
+แล้วก็ เปิดพัดลมเบอร์ 3	climate/fan_mode	3
+Blower speed 6 thanks	climate/fan_mode	6
+Blower on level 2	climate/fan_mode	2
+ลมไม่ค่อยมาเลย แรงขึ้นอีก	climate/fan_mode	up
+เป่าลมแรงๆหน่อย	climate/fan_mode	up
+Crank up the fan	climate/fan_mode	up
+ลมแรงจนหนาว เบาลงหน่อย	climate/fan_mode	down
+Turn the fan down a notch	climate/fan_mode	down
+The fan is too noisy	climate/fan_mode	down
+ขอเปิดหน้าต่างรับลมหน่อยนะ	windows_all	OPEN
+อยากได้ลมธรรมชาติ เปิดกระจกที	windows_all	OPEN
+ลดกระจกลงครึ่งนึง	windows_all	OPEN
+Crack the windows open	windows_all	OPEN
+Open the windows a bit	windows_all	OPEN
+หน้าต่างปิดให้หมดทุกบานเลย	windows_all	CLOSE
+ฝนตก ปิดกระจกเร็ว	windows_all	CLOSE
+กระจกช่วยยกขึ้นจนสุดที	windows_all	CLOSE
+Get those windows shut	windows_all	CLOSE
+Could you wind my windows back up	windows_all	CLOSE
+พอแล้ว หยุดกระจกก่อน	windows_all	STOP
+Okay windows, stop right there	windows_all	STOP
+เปิดท้ายให้หน่อยจะใส่ของ	tailgate	OPEN
+ช่วยเปิดกระโปรงหลังรถให้ที	tailgate	OPEN
+Open the boot, I need to load bags	tailgate	OPEN
+Pop the hatch for me would you	tailgate	OPEN
+ปิดท้ายรถให้ที	tailgate	CLOSE
+ใส่ของเสร็จแล้ว ปิดฝาหลังได้	tailgate	CLOSE
+Boot can close now	tailgate	CLOSE
+Shut the tailgate please	tailgate	CLOSE
+หยุดก่อน ฝาท้ายจะชนเพดาน	tailgate	STOP
+Freeze the tailgate where it is	tailgate	STOP
+เปิดหลังคาหน่อย อยากเห็นฟ้า	sunroof	OPEN
+ซันรูฟเลื่อนเปิดออกได้เลย	sunroof	OPEN
+Let the roof slide open	sunroof	OPEN
+Open up the glass roof	sunroof	OPEN
+เอ่อ ปิดหลังคาที	sunroof	CLOSE
+ปิดหลังคาเถอะ ฝุ่นเข้า	sunroof	CLOSE
+Moonroof closed please	sunroof	CLOSE
+Get the roof shut, it's dusty	sunroof	CLOSE
+หลังคาพอแค่นั้น หยุด	sunroof	STOP
+Stop the roof there	sunroof	STOP
+เปิดม่านบังแดดด้านบน	sunshade	OPEN
+Roll the shade above us open	sunshade	OPEN
+แดดแรง ปิดม่านหลังคาหน่อย	sunshade	CLOSE
+Close the shade over the roof	sunshade	CLOSE
+Pull the sun blind shut	sunshade	CLOSE
+ม่านบังแดดพอแค่นี้ก่อน	sunshade	STOP
+เปิดลมเบาะคนขับเบาสุด	seat_vent_driver	low
+Driver seat ventilation, middle setting	seat_vent_driver	low
+เบาะคนขับร้อน เปิดลมเย็นแรงสุด	seat_vent_driver	high
+Driver's seat fan to max	seat_vent_driver	high
+ปิดลมเบาะที่นั่งคนขับ	seat_vent_driver	off
+Stop cooling the driver seat	seat_vent_driver	off
+เบาะข้างคนขับเปิดลมเบาๆ	seat_vent_passenger	low
+Passenger seat vent on gentle	seat_vent_passenger	low
+เปิดพัดลมเบาะผู้โดยสารเต็มที่	seat_vent_passenger	high
+Passenger seat cooling to the highest	seat_vent_passenger	high
+ปิดเบาะเย็นผู้โดยสาร	seat_vent_passenger	off
+My passenger doesn't need the seat cooling anymore	seat_vent_passenger	off
+อยากให้ไฟ DRL ติด	drl	on
+Could the daytime running lights come on	drl	on
+I want the DRLs enabled	drl	on
+ปิดไฟเดย์ไลท์ได้เลย	drl	off
+Disable the daytime running lamps	drl	off
+แบตมือถือจะหมด ชาร์จบนแท่นให้หน่อย	wireless_charging	on
+เปิดชาร์จไร้สายที	wireless_charging	on
+Charge my phone wirelessly	wireless_charging	on
+Turn the charging pad on	wireless_charging	on
+ที่ชาร์จโทรศัพท์ปิดได้เลย	wireless_charging	off
+The charging pad can go off now	wireless_charging	off
+เงียบไป ขอเพลงฟังสักเพลง	media	play
+อยากฟังเพลงลูกกรุง	media	play
+ขอเพลงของ ปาล์มมี่	media	play
+เปิดเพลง คุกกี้เสี่ยงทาย	media	play
+Play something relaxing	media	play
+Some music would be nice right now	media	play
+หยุดเพลงไว้ก่อน	media	pause
+Hang on, pause what's playing	media	pause
+เพลงนี้ไม่ไหว เปลี่ยนที	media	next
+ไม่ชอบเพลงนี้ ข้ามไป	media	next
+เอ่อ ไปเพลงหน้าเลย	media	next
+Skip ahead to the next one	media	next
+ขอเพลงก่อนหน้านี้อีกที	media	previous
+Play the last song again	media	previous
+ดังกว่านี้อีกนิด	media	volume_up
+เพลงเบาไป เร่งอีกหน่อย	media	volume_up
+Turn the music up	media	volume_up
+เสียงเพลงดังไปหน่อย	media	volume_down
+Turn the music down	media	volume_down
+ปิดเสียงไปก่อน	media	mute
+Silence the audio	media	mute
+เปิดแอปคาร์เพลย์	open_app	carplay
+ต่อ CarPlay ให้หน่อย	open_app	carplay
+Show Apple CarPlay	open_app	carplay
+เปิด Android Auto ที	open_app	android_auto
+เข้าโหมด Android Auto	open_app	android_auto
+I'd like Android Auto on the screen	open_app	android_auto
+ขอเส้นทางไปสนามบิน	none	-
+ที่ชาร์จรถไฟฟ้าใกล้สุดอยู่ไหน	none	-
+โทรหาพี่ชาย	none	-
+พิมพ์ไลน์บอกแฟนว่าใกล้ถึงแล้ว	none	-
+มืดแล้ว ไฟหน้ารถเปิดให้ที	none	-
+ประตูล็อกให้หมดเลย	none	-
+ฝนลงหนัก ใบปัดน้ำฝนเปิดที	none	-
+เพลงนี้เพราะดีนะ	none	-
+Make sure all doors are locked	none	-
+How far to the next charging station	none	-
+Know any good jokes	none	-
+What's the time right now	none	-
+It's getting dark, headlights please	none	-
+Any new messages for me	none	-
+Set an alarm for 7	none	-
+Open the glovebox	none	-

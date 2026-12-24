@@ -1,0 +1,196 @@
+{
+  "_comment": "v4 short: the v3 controls and payloads with one- or two-word labels, no descriptions and a one- or two-word instruction, so a command reads ~4x fewer question tokens (control question 38 tokens instead of 189). label_to_key maps the labels to the car's control keys; payload keys are unchanged.",
+  "label_to_key": {
+    "ac": "climate/mode",
+    "temperature": "climate/temperature",
+    "fan": "climate/fan_mode",
+    "windows": "windows_all",
+    "driver seat": "seat_vent_driver",
+    "passenger seat": "seat_vent_passenger",
+    "lights": "drl",
+    "charger": "wireless_charging",
+    "music": "media",
+    "app": "open_app",
+    "other": "none"
+  },
+  "control": {
+    "type": "choice",
+    "instructions": "car control",
+    "criteria": {
+      "ac": "",
+      "temperature": "",
+      "fan": "",
+      "windows": "",
+      "tailgate": "",
+      "sunroof": "",
+      "sunshade": "",
+      "driver seat": "",
+      "passenger seat": "",
+      "lights": "",
+      "charger": "",
+      "music": "",
+      "app": "",
+      "other": ""
+    }
+  },
+  "payloads": {
+    "windows": {
+      "controls": [
+        "windows_all"
+      ],
+      "question": {
+        "type": "choice",
+        "instructions": "windows",
+        "criteria": {
+          "OPEN": "",
+          "CLOSE": "",
+          "STOP": ""
+        }
+      }
+    },
+    "tailgate": {
+      "controls": [
+        "tailgate"
+      ],
+      "question": {
+        "type": "choice",
+        "instructions": "tailgate",
+        "criteria": {
+          "OPEN": "",
+          "CLOSE": "",
+          "STOP": ""
+        }
+      }
+    },
+    "sunroof": {
+      "controls": [
+        "sunroof"
+      ],
+      "question": {
+        "type": "choice",
+        "instructions": "sunroof",
+        "criteria": {
+          "OPEN": "",
+          "CLOSE": "",
+          "STOP": ""
+        }
+      }
+    },
+    "sunshade": {
+      "controls": [
+        "sunshade"
+      ],
+      "question": {
+        "type": "choice",
+        "instructions": "sunshade",
+        "criteria": {
+          "OPEN": "",
+          "CLOSE": "",
+          "STOP": ""
+        }
+      }
+    },
+    "climate_mode": {
+      "controls": [
+        "climate/mode"
+      ],
+      "question": {
+        "type": "choice",
+        "instructions": "ac",
+        "criteria": {
+          "on": "",
+          "auto": "",
+          "off": ""
+        }
+      }
+    },
+    "temp_dir": {
+      "_comment": "asked only when the command has no number",
+      "controls": [
+        "climate/temperature"
+      ],
+      "question": {
+        "type": "choice",
+        "instructions": "temperature",
+        "criteria": {
+          "warmer": "",
+          "cooler": ""
+        }
+      }
+    },
+    "fan_dir": {
+      "_comment": "asked only when the command has no number",
+      "controls": [
+        "climate/fan_mode"
+      ],
+      "question": {
+        "type": "choice",
+        "instructions": "fan",
+        "criteria": {
+          "up": "",
+          "down": ""
+        }
+      }
+    },
+    "level": {
+      "controls": [
+        "seat_vent_driver",
+        "seat_vent_passenger"
+      ],
+      "question": {
+        "type": "choice",
+        "instructions": "seat vent",
+        "criteria": {
+          "off": "",
+          "low": "",
+          "high": ""
+        }
+      }
+    },
+    "switch": {
+      "controls": [
+        "drl",
+        "wireless_charging"
+      ],
+      "question": {
+        "type": "choice",
+        "instructions": "switch",
+        "criteria": {
+          "on": "",
+          "off": ""
+        }
+      }
+    },
+    "media_action": {
+      "controls": [
+        "media"
+      ],
+      "question": {
+        "type": "choice",
+        "instructions": "music",
+        "criteria": {
+          "play": "",
+          "pause": "",
+          "next": "",
+          "previous": "",
+          "volume_up": "",
+          "volume_down": "",
+          "mute": ""
+        }
+      }
+    },
+    "app": {
+      "controls": [
+        "open_app"
+      ],
+      "question": {
+        "type": "choice",
+        "instructions": "app",
+        "criteria": {
+          "carplay": "",
+          "android_auto": ""
+        }
+      }
+    }
+  }
+}

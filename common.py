@@ -16,6 +16,9 @@ CAR_QUESTIONS = os.path.join(HERE, "car_questions.json")    # Laya questions use
 QUESTIONS_DIR = os.path.join(HERE, "questions")             # question variants tried by eval_laya.py (tokens kept)
 EVAL_COMMANDS = os.path.join(HERE, "eval_commands.tsv")     # labeled commands for eval_laya.py
 EVAL_HELDOUT = os.path.join(HERE, "eval_heldout.tsv")       # labeled paraphrases, never used to tune questions
+# phrase-family test sets (v3): never in the training data, not even with politeness words around them
+EVAL_FAMILIES = [os.path.join(HERE, f) for f in ("eval_updown.tsv", "eval_aircon_mode.tsv", "eval_seat_vent.tsv",
+                                                 "eval_media.tsv")]
 
 
 def question_strings(obj):

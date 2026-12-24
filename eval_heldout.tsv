@@ -1,5 +1,5 @@
 # text	control	payload        (held-out paraphrases: written with other words than the option hints, never used to tune questions)
-ช่วยเปิดแอร์ให้หน่อย ร้อนจัง	climate/mode	auto
+ช่วยเปิดแอร์ให้หน่อย ร้อนจัง	climate/mode	on
 ปิดแอร์ได้เลย	climate/mode	off
 ขอแอร์ 24 องศา	climate/temperature	24
 ลมแรงไป ลดเหลือ 2	climate/fan_mode	2
@@ -14,7 +14,7 @@
 ปิดชาร์จไร้สาย	wireless_charging	off
 โทรหาแม่	none	-
 วันนี้ฝนจะตกไหม	none	-
-I'm hot, turn on the AC	climate/mode	auto
+I'm hot, turn on the AC	climate/mode	on
 Switch the air con off	climate/mode	off
 Make it warmer, 26 degrees	climate/temperature	26
 Turn the blower down to 2	climate/fan_mode	2

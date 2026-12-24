@@ -1,0 +1,81 @@
+# text	control	payload        (hand-written, temperatures and fan levels in few words; for checking a run)
+พัดลมเบอร์ 2	climate/fan_mode	2
+พัดลมเบอร์ 5	climate/fan_mode	5
+ลมเบอร์ 2	climate/fan_mode	2
+ลมเบอร์ 5	climate/fan_mode	5
+แอร์เบอร์ 2	climate/fan_mode	2
+แอร์เบอร์ 5	climate/fan_mode	5
+ลมแอร์ 2	climate/fan_mode	2
+ลมแอร์ 5	climate/fan_mode	5
+พัดลม 2	climate/fan_mode	2
+พัดลม 5	climate/fan_mode	5
+ขอพัดลมเบอร์ 2 หน่อย	climate/fan_mode	2
+ขอพัดลมเบอร์ 5 หน่อย	climate/fan_mode	5
+ปรับลมเป็นเบอร์ 2	climate/fan_mode	2
+ปรับลมเป็นเบอร์ 5	climate/fan_mode	5
+เปิดพัดลมแอร์เบอร์ 2	climate/fan_mode	2
+เปิดพัดลมแอร์เบอร์ 5	climate/fan_mode	5
+เอาลมสัก 2	climate/fan_mode	2
+เอาลมสัก 5	climate/fan_mode	5
+แรงลม 2	climate/fan_mode	2
+แรงลม 5	climate/fan_mode	5
+เร่งลมไปที่ 2	climate/fan_mode	2
+เร่งลมไปที่ 5	climate/fan_mode	5
+ลดลมเหลือ 2	climate/fan_mode	2
+ลดลมเหลือ 5	climate/fan_mode	5
+เบาพัดลมเหลือเบอร์ 2	climate/fan_mode	2
+เบาพัดลมเหลือเบอร์ 5	climate/fan_mode	5
+fan 2	climate/fan_mode	2
+fan 5	climate/fan_mode	5
+fan on 2	climate/fan_mode	2
+fan on 5	climate/fan_mode	5
+fan level 2	climate/fan_mode	2
+fan level 5	climate/fan_mode	5
+put the fan at 2	climate/fan_mode	2
+put the fan at 5	climate/fan_mode	5
+blower to 2	climate/fan_mode	2
+blower to 5	climate/fan_mode	5
+make the fan 2	climate/fan_mode	2
+make the fan 5	climate/fan_mode	5
+air speed 2	climate/fan_mode	2
+air speed 5	climate/fan_mode	5
+22 องศา	climate/temperature	22
+27 องศา	climate/temperature	27
+แอร์ 22	climate/temperature	22
+แอร์ 27	climate/temperature	27
+ขอแอร์ 22	climate/temperature	22
+ขอแอร์ 27	climate/temperature	27
+เปิดแอร์ 22	climate/temperature	22
+เปิดแอร์ 27	climate/temperature	27
+เอา 22 องศา	climate/temperature	22
+เอา 27 องศา	climate/temperature	27
+ปรับเป็น 22	climate/temperature	22
+ปรับเป็น 27	climate/temperature	27
+ตั้งไว้ที่ 22	climate/temperature	22
+ตั้งไว้ที่ 27	climate/temperature	27
+แอร์ 22 พอ	climate/temperature	22
+แอร์ 27 พอ	climate/temperature	27
+ขอ 22 องศาพอ	climate/temperature	22
+ขอ 27 องศาพอ	climate/temperature	27
+ลดแอร์เหลือ 22	climate/temperature	22
+ลดแอร์เหลือ 27	climate/temperature	27
+เพิ่มแอร์เป็น 22	climate/temperature	22
+เพิ่มแอร์เป็น 27	climate/temperature	27
+อยากได้ 22 องศา	climate/temperature	22
+อยากได้ 27 องศา	climate/temperature	27
+เปิดแอร์ 22 องศาให้หน่อย	climate/temperature	22
+เปิดแอร์ 27 องศาให้หน่อย	climate/temperature	27
+22 degrees	climate/temperature	22
+27 degrees	climate/temperature	27
+AC 22	climate/temperature	22
+AC 27	climate/temperature	27
+AC at 22	climate/temperature	22
+AC at 27	climate/temperature	27
+make it 22	climate/temperature	22
+make it 27	climate/temperature	27
+set it to 22	climate/temperature	22
+set it to 27	climate/temperature	27
+temperature 22	climate/temperature	22
+temperature 27	climate/temperature	27
+cool it to 22 degrees	climate/temperature	22
+cool it to 27 degrees	climate/temperature	27

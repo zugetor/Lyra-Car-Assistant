@@ -1,0 +1,47 @@
+# text	control	payload        (held-out: music. Never in the training data, see gen_train_data.py)
+# Previous track, song or artist names (stay play whatever the name says), music requests Lyra can't do (none),
+# and filler words in front ("ก็", "แล้วก็") that must not change the answer. The first line of each block is a
+# phrase the v2 model got wrong (from Gowajee's music commands); the rest are new phrasings.
+เพลงที่แล้ว	media	previous
+เล่นเพลงที่แล้ว	media	previous
+ก็ เล่นเพลงที่แล้ว	media	previous
+ก็เพลงที่แล้ว	media	previous
+ย้อนไปเพลงที่แล้วหน่อย	media	previous
+กลับไปเล่นเพลงก่อนหน้า	media	previous
+ขอเพลงเมื่อกี้อีกรอบ	media	previous
+Go to the previous song	media	previous
+Back to the last track	media	previous
+ขอเพลง สเตวิต มี	media	play
+เปิดเพลง แอร์วิชาม	media	play
+เล่นเพลงลูกทุ่ง	media	play
+แลนด์เพลงลูกทุ่ง	media	play
+ขอเพลงของ บอดี้สแลม	media	play
+เปิดเพลง ลาบานูน หน่อย	media	play
+เล่นเพลงของ ป๊อด โมเดิร์นด็อก	media	play
+เปิดเพลง ลมหนาว	media	play
+ขอเพลง ฝนตกไหม	media	play
+เล่นเพลงของ แอร์ ภัณฑิลา	media	play
+ขอฟังเพลงรักเศร้าๆ	media	play
+Play some Taylor Swift	media	play
+Play Hotel California	media	play
+Put on the song Cold Water	media	play
+ลบเพลงนี้ออกจากเพลย์ลิสต์	none	-
+เพลงนี้ชื่ออะไร	none	-
+เพลงต่อไปยาวเท่าไหร่	none	-
+แรนด้อมเพลง	none	-
+ใครร้องเพลงนี้	none	-
+เพิ่มเพลงนี้เข้าเพลย์ลิสต์	none	-
+เพลงนี้ออกปีไหน	none	-
+What song is this	none	-
+Who sings this	none	-
+Add this song to my favorites	none	-
+Delete this song	none	-
+แล้วก็ ข้ามเพลงนี้	media	next
+ก็ หยุดเพลง	media	pause
+เอ่อ เพิ่มเสียงหน่อย	media	volume_up
+แล้วก็ ปิดเสียงเพลง	media	mute
+ก็เปิดเพลงต่อ	media	play
+ก็ เปิดแอร์	climate/mode	on
+แล้วก็ ปิดกระจก	windows_all	CLOSE
+ก็ เปิดฝาท้าย	tailgate	OPEN
+เอ่อ ปิดไฟเดย์ไลท์	drl	off

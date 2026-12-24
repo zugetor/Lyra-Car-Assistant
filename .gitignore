@@ -9,8 +9,11 @@ __pycache__/
 cache/
 laya_pruned_enth/
 laya_finetuned_enth/
+laya_finetuned_v*/
 data/
+data_v*/
 export/
+export_v*/
 
 # never commit model files, wherever they end up
 *.safetensors
