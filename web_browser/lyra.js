@@ -162,6 +162,44 @@ export function readNumber(text, control) {
   return null;
 }
 
+// The files of a model bundle under `base`. cache: a Cache Storage name; then every file is downloaded once, read from
+// the browser's cache on later visits, and whatever that cache holds from another base (an older revision) is dropped.
+export async function bundleFiles(base, cache = null) {
+  const baseUrl = new URL(base, location.href).href;
+  const store = cache && self.caches ? await caches.open(cache).catch(() => null) : null;
+  if (store) for (const req of await store.keys()) if (!req.url.startsWith(baseUrl)) await store.delete(req);
+  const open = async (p) => {
+    const url = baseUrl + p;
+    const hit = store && await store.match(url);
+    return hit ? { url, r: hit, cached: true } : { url, r: await fetch(url), cached: false };
+  };
+  const read = async ({ url, r, cached }, onChunk = () => {}) => {
+    const reader = r.body.getReader();
+    const chunks = [];
+    let size = 0;
+    for (;;) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      chunks.push(value);
+      size += value.length;
+      onChunk(value.length);
+    }
+    const bytes = new Uint8Array(size);
+    let off = 0;
+    for (const c of chunks) { bytes.set(c, off); off += c.length; }
+    if (store && !cached) {
+      store.put(url, new Response(bytes, { headers: { "Content-Length": String(size) } })).catch(() => {});
+    }
+    return bytes;
+  };
+  const getJson = async (p, optional = false) => {
+    const o = await open(p);
+    if (!o.r.ok) { if (optional) return null; throw new Error(`${o.url}: HTTP ${o.r.status}`); }
+    return JSON.parse(new TextDecoder().decode(await read(o)));
+  };
+  return { open, read, getJson };
+}
+
 // --------------------------------------------------------------------------- the car runtime
 export class CarAssistant {
   // base: folder or URL with the export/ bundle, e.g. a Hugging Face ".../resolve/<revision>/".
@@ -169,38 +207,7 @@ export class CarAssistant {
   // visits, so `base` must point at files that never change (a pinned revision, not "main"). Cached files from
   // any other base are deleted.
   static async load({ base = "../export/", onProgress = () => {}, gate = "margin", cache = null } = {}) {
-    const baseUrl = new URL(base, location.href).href;
-    const store = cache && self.caches ? await caches.open(cache).catch(() => null) : null;
-    if (store) for (const req of await store.keys()) if (!req.url.startsWith(baseUrl)) await store.delete(req);
-    const open = async (p) => {
-      const url = baseUrl + p;
-      const hit = store && await store.match(url);
-      return hit ? { url, r: hit, cached: true } : { url, r: await fetch(url), cached: false };
-    };
-    const read = async ({ url, r, cached }, onChunk = () => {}) => {
-      const reader = r.body.getReader();
-      const chunks = [];
-      let size = 0;
-      for (;;) {
-        const { done, value } = await reader.read();
-        if (done) break;
-        chunks.push(value);
-        size += value.length;
-        onChunk(value.length);
-      }
-      const bytes = new Uint8Array(size);
-      let off = 0;
-      for (const c of chunks) { bytes.set(c, off); off += c.length; }
-      if (store && !cached) {
-        store.put(url, new Response(bytes, { headers: { "Content-Length": String(size) } })).catch(() => {});
-      }
-      return bytes;
-    };
-    const getJson = async (p, optional = false) => {
-      const o = await open(p);
-      if (!o.r.ok) { if (optional) return null; throw new Error(`${o.url}: HTTP ${o.r.status}`); }
-      return JSON.parse(new TextDecoder().decode(await read(o)));
-    };
+    const { open, read, getJson } = await bundleFiles(base, cache);
     onProgress("tokenizer");
     const [tj, tcfg, qcfg, rl, summary] = await Promise.all([
       getJson("tokenizer/tokenizer.json"), getJson("tokenizer/tokenizer_config.json"), getJson("car_questions.json"),
