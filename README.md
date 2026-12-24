@@ -11,7 +11,7 @@ speech -> text -> Lyra reads the command once -> 1 of 41 answers, e.g. "tailgate
 ```
 
 Where it stands: the current model answers in **one pass** — it reads only the driver's words, once. It's 132 MB and
-takes about 3 ms per command on a Mac (about 16 ms in the browser). It gets 173 of 184 new sentences right (94%), and
+takes about 3 ms per command on a Mac (20–40 ms in the browser). It gets 173 of 184 new sentences right (94%), and
 of 537 sentences that aren't commands at all it acts on one. All of it was typed by hand, though, so real recordings
 from real drivers are the test that counts — that and latency/RAM on the actual hardware.
 
@@ -328,7 +328,7 @@ The seat sentences weren't free: `dev_commands.tsv` went from 146 to 142 and the
 move those numbers about as much, so part of it may be luck.
 
 The gain is speed: a median of about **3 ms** per command against about 30 ms on the same Mac (CPU, 4 threads), roughly
-10x, and about 16 ms in the browser. The probabilities are flatter than the question-based model's, so the ask-again
+10x, and 20–40 ms in the browser with 4 threads. The probabilities are flatter than the question-based model's, so the ask-again
 margin is 0.15 here against 0.5 there.
 
 Known misses, all without asking again:
