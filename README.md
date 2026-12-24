@@ -12,8 +12,8 @@ speech -> text -> Lyra reads the command once -> 1 of 41 answers, e.g. "tailgate
 
 Where it stands: the current model answers in **one pass** — it reads only the driver's words, once. It's 132 MB and
 takes about 3 ms per command on a Mac (20–40 ms in the browser). It gets 173 of 184 new sentences right (94%), and
-of 537 sentences that aren't commands at all it acts on one. All of it was typed by hand, though, so real recordings
-from real drivers are the test that counts — that and latency/RAM on the actual hardware.
+of 537 sentences that aren't commands at all it acts on one. The commands were all typed by one person, though, so real
+recordings from real drivers are the test that counts — that and latency/RAM on the actual hardware.
 
 The model before it was asked questions instead ("which control?", then "which payload?"). It's still here: the
 one-pass model grows out of it, and most of [How it works](#how-it-works) is about it.
